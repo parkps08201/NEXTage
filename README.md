@@ -15,7 +15,7 @@
 
 ### SNS
 
--![alt text](<스크린샷 2026-11-30 16.34.08-1.png>)
+![alt text](넥스테이지-1.png)
 
 ![alt text](icons8-youtube-48.png) [유튜브 바로가기](https://www.youtube.com/@NEXTage_band7979)
 
