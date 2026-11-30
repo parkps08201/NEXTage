@@ -19,7 +19,7 @@
 
 ![alt text](icons8-youtube-48.png) [유튜브 바로가기](https://www.youtube.com/@NEXTage_band7979)
 
-![alt text](icons8-인스-타-그램-48-1.png)[인스타 바로가기](https://www.instagram.com/nextage7979)
+![alt text](icons8-인스-타-그램-48.png) [인스타 바로가기](https://www.instagram.com/nextage7979)
 
 GitHUB
 [GitHub저장소](https://github.com/parkps08201/NEXTage7979)
