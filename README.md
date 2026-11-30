@@ -21,7 +21,7 @@
 
 ![alt text](icons8-인스-타-그램-48.png) [인스타 바로가기](https://www.instagram.com/nextage7979)
 
-![alt text](._icons8-github의-48.png)[GitHUB 바로가기](https://github.com/parkps08201/NEXTage7979)
+![alt text](icons8-github의-48-1.png) [GitHUB 바로가기](https://github.com/parkps08201/NEXTage7979)
 
 #### 멤버
 
