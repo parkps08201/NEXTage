@@ -29,4 +29,4 @@ Vocal: 김민주 이가영 <br>
 1st Keyboard: 김지원 <br>
 2st Keyboard: 이영균 <br>
 Bass: 박솔 <br>
-Drum: 김송# NEXTage <br>
+Drum: 김송 <br>
