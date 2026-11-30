@@ -26,8 +26,8 @@ GitHUB
 
 #### 멤버
 
-Vocal: 김민주 이가영
-1st Keyboard: 김지원
-2st Keyboard: 이영균
-Bass: 박솔
-Drum: 김송# NEXTage
+Vocal: 김민주 이가영 <br>
+1st Keyboard: 김지원 <br>
+2st Keyboard: 이영균 <br>
+Bass: 박솔 <br>
+Drum: 김송# NEXTage <br>
